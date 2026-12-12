@@ -1,6 +1,6 @@
 cask "panal" do
-  version "1.8.0"
-  sha256 "a63c6844b79bb972c75bc8eb8fa1d6dbc0eec5d81638762dbe4118e10e387892"
+  version "1.9.0"
+  sha256 "f5420e291d6f9e10e1a9fccc8f1337101a6f716e8b59bb837cc0d92dd97ef874"
 
   url "https://github.com/elionaz/panal/releases/download/v#{version}/panal-#{version}-macos-universal.zip"
   name "panal"
